@@ -1,1 +1,1 @@
-Welcome to the FirstSoloProject wiki!
+Welcome to the R.E.mind wiki!
