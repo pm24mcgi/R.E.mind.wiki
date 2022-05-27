@@ -32,6 +32,7 @@
 * Code snippets to highlight the best code
 
 # 7. Bonus Features
+* Rich-Text Editing
 * Tasks
 * Lists
 * Google Maps API
