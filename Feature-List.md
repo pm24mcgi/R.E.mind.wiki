@@ -8,7 +8,7 @@
 
 # 2. Hosting on Heroku
 
-# 3. Properties
+# 3. Properties (Notebooks)
 * Logged in users can POST properties.
 * Logged in users can EDIT and DELETE properties.
 * Logged in users can GET all their properties.
