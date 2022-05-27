@@ -36,7 +36,7 @@
 
 # 7. Bonus Features
 * Rich-Text Editing
+* Google Maps API
 * Tasks
 * Lists
-* Google Maps API
 * Calendar
