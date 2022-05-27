@@ -18,8 +18,11 @@
 * Logged in users can EDIT and DELETE their own notes.
 * Logged in users can GET all their notes by each property.
 
+# 5. Tags
+* Logged in users can GET all preset tags and assign them to properties.
+
 # 5. Search
-* Logged in get can search all properties.
+* Logged in users can search all properties.
 
 # 6. Production README
 * Brief explanation of what the app is and does.
