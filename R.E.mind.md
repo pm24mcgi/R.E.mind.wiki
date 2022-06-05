@@ -1,11 +1,52 @@
-<h1 align="center">:house_with_garden::earth_americas::briefcase::office: Welcome to R.E.mind! :office::briefcase::earth_americas::house_with_garden:</h1>
+<h1 align="center">:Welcome to R.E.mind!</h1>
+<h1 align="center">:house_with_garden::earth_americas::briefcase::office:</h1>
 
 <p align="center">The notes app for Real Estate professionals to keep track of the properties they engage with.
 We can all be a little forgetful at times. Remind yourself of the important Real Estate details with R.E.mind!</p>
 
 <p align="center"><a  href="https://r-e-mind.herokuapp.com/">R.E.mind Live Demo</a></p>
 
+# Getting started
+
+## Clone this repository
+git clone https://github.com/pm24mcgi/R.E.mind
+
+## Install dependencies
+npm install
+
+## Create a .env file based on the example with proper settings for your development environment
+## Setup your PostgreSQL user, password and database and make sure it matches your .env file
+## Migrate and seed your database
+npx dotenv sequelize db:create
+npx dotenv sequelize db:migrate
+npx dotenv sequelize db:seed:all
+
+## Run `npm start` in folder "backend", then run `npm start` in folder "frontend"
+## Get to surfing!
+
+
+# Application Architecture
+R.E.mind is built on a React/Redux frontend and an Express backend, while using PostgresSQL as a database.
+
+# Techonologies Used
+* [React.js](https://reactjs.org/)
+* [Redux](https://redux.js.org/)
+* [Javascript](https://www.javascript.com/)
+* [PostgresSQL](https://www.postgresql.org/)
+* [Sequelize](https://sequelize.org/)
+* [Express.js](https://expressjs.com/)
+* [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
+# Conclusion and Next Steps
+The next step for R.E.mind is to broaden the functionality of comments, likes, and tags.
+
+# Contact
+<a href="https://www.linkedin.com/in/john-allan-hinds-2aba11237/">Linkedin</a> | <a href="https://github.com/jabistro">Github</a> |
+<a href="https://github.com/jabistro/survivr/wiki">Git Wiki for R.E.mind</a>
+
 # Feature List
+
+R.E.mind is a full stack application that allows users to create and track properties they are currently or plan to engage with. Bonus features are currently under development.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
