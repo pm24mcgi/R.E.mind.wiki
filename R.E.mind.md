@@ -8,7 +8,7 @@ We can all be a little forgetful at times. Remind yourself of the important Real
 
 # Summary & Next Steps
 
-R.E.mind is a full stack application that allows users to maintain valuable information on properties they are currently engaged with. This includes the ability to store important notes and track location. Additional functionality is under development and can be found under **_Bonus Features_** in the Features section listed below.
+R.E.mind is a full stack application that allows users to maintain valuable information on properties they are currently engaged with. This includes the ability to store important notes and track location. Additional functionality is under development and can be found under **_Future Features_** in the Features section listed below.
 
 # Getting started
 1. Clone this repository
@@ -23,9 +23,7 @@ npm install
 4. Setup your PostgreSQL user, password and database and make sure it matches your .env file
 5. Migrate and seed your database
 ```
-npx dotenv sequelize db:create
-npx dotenv sequelize db:migrate
-npx dotenv sequelize db:seed:all
+npx dotenv sequelize db:create && npx dotenv sequelize db:migrate && npx dotenv sequelize db:seed:all
 ```
 6. Run `npm start` in folder "backend", then run `npm start` in folder "frontend"
 
@@ -33,7 +31,7 @@ npx dotenv sequelize db:seed:all
 # Application Architecture
 R.E.mind utilizes a React.js/Redux frontend and an Express backend. The database was constructed with PostgresSQL.
 
-# Techonology
+# Technology
 * [React.js](https://reactjs.org/)
 * [Redux](https://redux.js.org/)
 * [Express.js](https://expressjs.com/)
@@ -76,7 +74,7 @@ R.E.mind utilizes a React.js/Redux frontend and an Express backend. The database
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 6. Bonus Features
+## 6. Future Features
 The following functionality is under development
 * Rich-Text Editing
 * Google Maps API
