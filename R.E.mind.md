@@ -6,9 +6,9 @@ We can all be a little forgetful at times. Remind yourself of the important Real
 
 <p align="center"><a  href="https://r-e-mind.herokuapp.com/">R.E.mind Live Demo</a></p>
 
-# Summary
+# Summary & Next Steps
 
-R.E.mind is a full stack application that allows users to create and track properties they are currently or plan to engage with. Bonus features are currently under development.
+R.E.mind is a full stack application that allows users to maintain valuable information on properties they are currently engaged with. This includes the ability to store important notes and track location. Additional functionality is under development and can be found under Bonus Features in the Features listed below.
 
 # Getting started
 1. Clone this repository
@@ -31,19 +31,16 @@ npx dotenv sequelize db:seed:all
 
 
 # Application Architecture
-R.E.mind is built on a React/Redux frontend and an Express backend, while using PostgresSQL as a database.
+R.E.mind utilizes a React.js/Redux frontend and an Express backend. The database was constructed with PostgresSQL.
 
-# Techonologies Used
+# Techonology
 * [React.js](https://reactjs.org/)
 * [Redux](https://redux.js.org/)
+* [Express.js](https://expressjs.com/)
 * [Javascript](https://www.javascript.com/)
 * [PostgresSQL](https://www.postgresql.org/)
 * [Sequelize](https://sequelize.org/)
-* [Express.js](https://expressjs.com/)
 * [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
-
-# Next Steps
-R.E.mind is actively working on implementing the bonus features listed below.
 
 # Contact
 <a href="https://www.linkedin.com/in/john-allan-hinds-2aba11237/">Linkedin</a> | <a href="https://github.com/jabistro">Github</a> |
@@ -80,6 +77,7 @@ R.E.mind is actively working on implementing the bonus features listed below.
 * Code snippets to highlight the best code
 
 ## 6. Bonus Features
+The following functionality is under development
 * Rich-Text Editing
 * Google Maps API
 * Tasks
