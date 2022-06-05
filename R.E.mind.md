@@ -43,8 +43,8 @@ R.E.mind utilizes a React.js/Redux frontend and an Express backend. The database
 * [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 # Contact
-<a href="https://www.linkedin.com/in/john-allan-hinds-2aba11237/">Linkedin</a> | <a href="https://github.com/jabistro">Github</a> |
-<a href="https://github.com/jabistro/survivr/wiki">Git Wiki for R.E.mind</a>
+<a href="https://github.com/pm24mcgi">Github</a> | <a href="https://github.com/pm24mcgi/R.E.mind">Git for R.E.mind</a> |
+<a href="https://github.com/pm24mcgi/R.E.mind/wiki">Git Wiki for R.E.mind</a>
 
 # Feature List
 
