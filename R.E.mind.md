@@ -9,7 +9,7 @@ We can all be a little forgetful at times. Remind yourself of the important Real
 # Getting started
 1. Clone this repository
 ```
-git clone https://github.com/jabistro/survivr
+https://github.com/pm24mcgi/R.E.mind
 ```
 2. Install dependencies
 ```
