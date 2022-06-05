@@ -7,22 +7,24 @@ We can all be a little forgetful at times. Remind yourself of the important Real
 <p align="center"><a  href="https://r-e-mind.herokuapp.com/">R.E.mind Live Demo</a></p>
 
 # Getting started
-
-## Clone this repository
-git clone https://github.com/pm24mcgi/R.E.mind
-
-## Install dependencies
+1. Clone this repository
+```
+git clone https://github.com/jabistro/survivr
+```
+2. Install dependencies
+```
 npm install
-
-## Create a .env file based on the example with proper settings for your development environment
-## Setup your PostgreSQL user, password and database and make sure it matches your .env file
-## Migrate and seed your database
+```
+3. Create a .env file based on the example with proper settings for your development environment
+4. Setup your PostgreSQL user, password and database and make sure it matches your .env file
+5. Migrate and seed your database
+```
 npx dotenv sequelize db:create
 npx dotenv sequelize db:migrate
 npx dotenv sequelize db:seed:all
-
-## Run `npm start` in folder "backend", then run `npm start` in folder "frontend"
-## Get to surfing!
+```
+6. Run `npm start` in folder "backend", then run `npm start` in folder "frontend"
+7. Get to surfing!
 
 
 # Application Architecture
