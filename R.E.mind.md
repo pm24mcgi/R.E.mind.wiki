@@ -42,3 +42,7 @@ Welcome to the FirstSoloProject wiki!
 * Tasks
 * Lists
 * Calendar
+
+# DB Schema
+![170887783-e8d9b2f6-fd17-4904-b295-e62db8b984fd](https://user-images.githubusercontent.com/99216796/172063314-dc8712c5-5fde-4c6b-9d6c-785b36b3ecae.png)
+
