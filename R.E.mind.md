@@ -6,6 +6,10 @@ We can all be a little forgetful at times. Remind yourself of the important Real
 
 <p align="center"><a  href="https://r-e-mind.herokuapp.com/">R.E.mind Live Demo</a></p>
 
+# Summary
+
+R.E.mind is a full stack application that allows users to create and track properties they are currently or plan to engage with. Bonus features are currently under development.
+
 # Getting started
 1. Clone this repository
 ```
@@ -38,16 +42,14 @@ R.E.mind is built on a React/Redux frontend and an Express backend, while using 
 * [Express.js](https://expressjs.com/)
 * [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-# Conclusion and Next Steps
-The next step for R.E.mind is to broaden the functionality of comments, likes, and tags.
+# Next Steps
+R.E.mind is actively working on implementing the bonus features listed below.
 
 # Contact
 <a href="https://www.linkedin.com/in/john-allan-hinds-2aba11237/">Linkedin</a> | <a href="https://github.com/jabistro">Github</a> |
 <a href="https://github.com/jabistro/survivr/wiki">Git Wiki for R.E.mind</a>
 
 # Feature List
-
-R.E.mind is a full stack application that allows users to create and track properties they are currently or plan to engage with. Bonus features are currently under development.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
