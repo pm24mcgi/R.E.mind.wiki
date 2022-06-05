@@ -3,6 +3,8 @@
 <p align="center">The notes app for Real Estate professionals to keep track of the properties they engage with.
 We can all be a little forgetful at times. Remind yourself of the important Real Estate details with R.E.mind!</p>
 
+<p align="center"><a  href="https://r-e-mind.herokuapp.com/">R.E.mind Live Demo</a></p>
+
 # Feature List
 
 ## 1. New account creation, log in, log out, and guest/demo login
