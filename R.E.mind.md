@@ -1,4 +1,5 @@
-Welcome to the FirstSoloProject wiki!
+Welcome to R.E.mind! The notes app for Real Estate professionals to keep track of the properties they engage with.
+We can all be a little forgetful at times. Remind yourself of the important Real Estate details with R.E.mind!
 
 # Feature List
 
