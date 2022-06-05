@@ -1,7 +1,7 @@
 <h1 align="center">:house_with_garden::earth_americas::office: Welcome to R.E.mind! :office::earth_americas::house_with_garden:</h1>
 
-The notes app for Real Estate professionals to keep track of the properties they engage with.
-We can all be a little forgetful at times. Remind yourself of the important Real Estate details with R.E.mind!
+<p align="center">The notes app for Real Estate professionals to keep track of the properties they engage with.
+We can all be a little forgetful at times. Remind yourself of the important Real Estate details with R.E.mind!</p>
 
 # Feature List
 
