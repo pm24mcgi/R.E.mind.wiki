@@ -43,7 +43,7 @@ R.E.mind utilizes a React.js/Redux frontend and an Express backend. The database
 * [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 # Contact
-<a href="https://github.com/pm24mcgi">Github</a> | <a href="https://github.com/pm24mcgi/R.E.mind">Git for R.E.mind</a> |
+<a href="https://github.com/pm24mcgi">Developer's Github</a> | <a href="https://github.com/pm24mcgi/R.E.mind">Git for R.E.mind</a> |
 <a href="https://github.com/pm24mcgi/R.E.mind/wiki">Git Wiki for R.E.mind</a>
 
 # Feature List
