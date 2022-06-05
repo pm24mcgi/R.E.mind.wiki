@@ -19,9 +19,9 @@ https://github.com/pm24mcgi/R.E.mind
 ```
 npm install
 ```
-3. Create a .env file based on the example with proper settings for your development environment
-4. Setup your PostgreSQL user, password and database and make sure it matches your .env file
-5. Migrate and seed your database
+3. Create a .env file
+4. Setup your PostgreSQL user and database
+5. Create, migrate and seed your database
 ```
 npx dotenv sequelize db:create && npx dotenv sequelize db:migrate && npx dotenv sequelize db:seed:all
 ```
@@ -31,7 +31,7 @@ npx dotenv sequelize db:create && npx dotenv sequelize db:migrate && npx dotenv 
 # Application Architecture
 R.E.mind utilizes a React.js/Redux frontend and an Express backend. The database was constructed with PostgresSQL.
 
-# Technology
+# Technologies Used
 * [React.js](https://reactjs.org/)
 * [Redux](https://redux.js.org/)
 * [Express.js](https://expressjs.com/)
