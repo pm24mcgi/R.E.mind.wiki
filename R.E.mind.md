@@ -8,7 +8,7 @@ We can all be a little forgetful at times. Remind yourself of the important Real
 
 # Summary & Next Steps
 
-R.E.mind is a full stack application that allows users to maintain valuable information on properties they are currently engaged with. This includes the ability to store important notes and track location. Additional functionality is under development and can be found under **Bonus Features** in the Features section listed below.
+R.E.mind is a full stack application that allows users to maintain valuable information on properties they are currently engaged with. This includes the ability to store important notes and track location. Additional functionality is under development and can be found under **_Bonus Features_** in the Features section listed below.
 
 # Getting started
 1. Clone this repository
