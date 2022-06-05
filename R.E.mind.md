@@ -1,4 +1,4 @@
-<h1 align="center">:Welcome to R.E.mind!</h1>
+<h1 align="center">Welcome to R.E.mind!</h1>
 <h1 align="center">:house_with_garden::earth_americas::briefcase::office:</h1>
 
 <p align="center">The notes app for Real Estate professionals to keep track of the properties they engage with.
