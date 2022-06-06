@@ -16,9 +16,6 @@ We can all be a little forgetful at times. Remind yourself of the important Real
 
 ## Feature View
 ![propertyDetail](https://user-images.githubusercontent.com/99216796/172123747-89820fe5-819c-40d8-b2c4-76a2f79abb6d.jpg)
-![addProperty](https://user-images.githubusercontent.com/99216796/172123764-d05c6250-a75c-4baf-94cd-b8e07ad7afd7.jpg)
-![notes](https://user-images.githubusercontent.com/99216796/172123770-d6b56bbe-5ef7-4f29-97cb-288d37f5e9d4.jpg)
-
 
 # Summary & Next Steps
 
