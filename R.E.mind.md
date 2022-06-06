@@ -10,8 +10,6 @@ We can all be a little forgetful at times. Remind yourself of the important Real
 
 ## Splash Page
 ![splash1](https://user-images.githubusercontent.com/99216796/172123621-f2e5da7c-ec12-426c-b15a-c72be6807571.jpg)
-![splash2](https://user-images.githubusercontent.com/99216796/172123627-16dd25cc-1a81-4901-a004-e7beef699bd7.jpg)
-![splash3](https://user-images.githubusercontent.com/99216796/172123640-ae852170-a2a2-4cb7-8f8f-bd53f6388cdc.jpg)
 
 ## Main
 ![mainView](https://user-images.githubusercontent.com/99216796/172123685-8e38eb59-4890-4ef9-9583-13d2be556f96.jpg)
