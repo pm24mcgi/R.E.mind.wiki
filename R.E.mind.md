@@ -6,6 +6,22 @@ We can all be a little forgetful at times. Remind yourself of the important Real
 
 <p align="center"><a  href="https://r-e-mind.herokuapp.com/">R.E.mind Live Demo</a></p>
 
+# Screenshots
+
+## Splash Page
+![splash1](https://user-images.githubusercontent.com/99216796/172123621-f2e5da7c-ec12-426c-b15a-c72be6807571.jpg)
+![splash2](https://user-images.githubusercontent.com/99216796/172123627-16dd25cc-1a81-4901-a004-e7beef699bd7.jpg)
+![splash3](https://user-images.githubusercontent.com/99216796/172123640-ae852170-a2a2-4cb7-8f8f-bd53f6388cdc.jpg)
+
+## Main
+![mainView](https://user-images.githubusercontent.com/99216796/172123685-8e38eb59-4890-4ef9-9583-13d2be556f96.jpg)
+
+## Feature View
+![propertyDetail](https://user-images.githubusercontent.com/99216796/172123747-89820fe5-819c-40d8-b2c4-76a2f79abb6d.jpg)
+![addProperty](https://user-images.githubusercontent.com/99216796/172123764-d05c6250-a75c-4baf-94cd-b8e07ad7afd7.jpg)
+![notes](https://user-images.githubusercontent.com/99216796/172123770-d6b56bbe-5ef7-4f29-97cb-288d37f5e9d4.jpg)
+
+
 # Summary & Next Steps
 
 R.E.mind is a full stack application that allows users to maintain valuable information on properties they are currently engaged with. This includes the ability to store important notes and track location. Additional functionality is under development and can be found under **_Future Features_** in the Features section listed below.
